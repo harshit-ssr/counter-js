@@ -1,0 +1,21 @@
+#counterlabel{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: block;
+    text-align: center;
+    font-size: 10em;
+}
+#buttonContainer{
+    text-align: center;
+}
+.button{
+    padding: 10px, 20px;
+    border: 5px;
+    background-color:limegreen ;
+    color: antiquewhite;
+    cursor: pointer;
+    font-size: 2em;
+    transition: background-color 0.25s;
+}
+.button:hover{
+    background-color: lime;
+}
